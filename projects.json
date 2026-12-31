@@ -626,7 +626,12 @@
     "imageAlt": "Dimensioned front view of the circulation pump system, including the heat pump, tank, piping and pump.",
     "imageCaption": "Dimensioned pump system — front view, from the original project report.",
     "thumbnailFit": "contain",
-    "documentLinks": [],
+    "documentLinks": [
+      {
+        "title": "Fluid Mechanics final project report (16 pages)",
+        "path": "assets/ground-loop-piping/final-report.pdf"
+      }
+    ],
     "fullGalleryTitle": "System layout and engineering drawings",
     "fullGallery": [
       {
