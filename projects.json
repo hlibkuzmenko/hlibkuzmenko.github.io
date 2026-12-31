@@ -1,0 +1,986 @@
+[
+  {
+    "id": "dbf-capstone",
+    "title": "AIAA Design/Build/Fly",
+    "subtitle": "MEE 487/488 · Capstone Design I & II",
+    "categories": [
+      "Aerospace",
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "status": "In progress",
+    "featured": true,
+    "imageLabel": "Wing CAD render / prototype photograph",
+    "summary": "Wing structural design, CAD development and aircraft integration for a capstone aircraft based on the 2026–2027 AIAA Design/Build/Fly rules.",
+    "objective": "Design, manufacture and fly an electrically powered, radio-controlled aircraft based on the 2026–2027 AIAA Design/Build/Fly mission requirements. The missions include a test flight, sensor transportation, in-flight sensor deployment, towing and recovery, and a ground mission involving a protective shipping container. The selected aircraft configuration uses a high wing, conventional tail, single electric motor and tricycle landing gear.",
+    "role": "I am responsible for the structural design of the wing, control surface sizing and integration with the fuselage. During conceptual design, I contributed to the evaluation of aircraft configurations, CAD modeling and performance calculations. During detailed design, I calculated spanwise loads, sized the main spar and developed the wing assembly in SolidWorks in coordination with my teammates. I also serve as the rotating capstone team lead, coordinating weekly progress meetings and deliverables.",
+    "approach": [
+      "Used the lift distribution provided by a teammate to calculate spanwise shear forces and bending moments at the design load factor.",
+      "Selected and sized a carbon-fiber tubular main spar, evaluated bending stress and estimated wingtip deflection. The design requirement was 6g with a minimum factor of safety of 1.5.",
+      "Designed the rib layout using birch plywood reinforcement near the fuselage and lighter balsa ribs toward the tips, with balsa stringers, a leading-edge D-box and a birch plywood rear spar.",
+      "Developed the SolidWorks wing assembly and engineering drawings, including the flaperons, and coordinated the wing-to-fuselage interface and manufacturing considerations with the team."
+    ],
+    "metrics": [
+      [
+        "6 ft",
+        "Aircraft wingspan"
+      ],
+      [
+        "20.62 lb",
+        "Design maximum gross takeoff weight"
+      ],
+      [
+        "NACA 4412",
+        "Wing airfoil"
+      ],
+      [
+        "3.5",
+        "Wing aspect ratio"
+      ],
+      [
+        "6g",
+        "Design load factor (minimum safety factor 1.5)"
+      ],
+      [
+        "2.52",
+        "Calculated main spar safety factor at 6g"
+      ],
+      [
+        "1.864 in",
+        "Estimated wingtip deflection at 6g"
+      ]
+    ],
+    "outcome": "The detailed design phase produced a complete team aircraft design, a wing CAD assembly, engineering drawings and a structural analysis. The selected wing structure balances strength, weight and manufacturability. Fabrication, structural load testing, system verification and flight testing are the next steps.",
+    "documents": [],
+    "image": "assets/dbf-capstone/wing-isometric.webp",
+    "imageAlt": "Isometric CAD view of the capstone aircraft wing structural assembly.",
+    "imageCaption": "Wing structural assembly — isometric CAD view.",
+    "thumbnailFit": "contain",
+    "gallery": [
+      {
+        "image": "assets/dbf-capstone/wing-top.webp",
+        "alt": "Top CAD view showing the wing planform and structure.",
+        "caption": "Wing CAD — top view."
+      },
+      {
+        "image": "assets/dbf-capstone/wing-front.webp",
+        "alt": "Front CAD view of the full-span wing.",
+        "caption": "Wing CAD — front view."
+      },
+      {
+        "image": "assets/dbf-capstone/wing-side.webp",
+        "alt": "Side CAD view showing the airfoil profile and internal rib structure.",
+        "caption": "Wing CAD — side view."
+      }
+    ],
+    "fullGalleryTitle": "Full aircraft assembly — team design",
+    "fullGallery": [
+      {
+        "image": "assets/dbf-capstone/aircraft-assembly.png",
+        "alt": "Original team engineering drawing with isometric, top, front and side views of the entire aircraft.",
+        "caption": "Complete aircraft assembly drawing — capstone team; drawn by B. Pridgeon."
+      }
+    ],
+    "drawings": [
+      {
+        "image": "assets/dbf-capstone/wing-assembly.png",
+        "alt": "Dimensioned wing assembly drawing in orthographic and isometric views.",
+        "caption": "Wing assembly drawing."
+      },
+      {
+        "image": "assets/dbf-capstone/wing-flaperons.png",
+        "alt": "Wing assembly drawing showing the left and right flaperons separated from the main wing.",
+        "caption": "Wing and flaperon assembly drawing."
+      },
+      {
+        "image": "assets/dbf-capstone/wing-exploded.png",
+        "alt": "Exploded main wing assembly drawing with component callouts.",
+        "caption": "Exploded main wing assembly drawing."
+      }
+    ],
+    "documentLinks": [
+      {
+        "title": "Complete wing drawing package (79 pages)",
+        "path": "assets/dbf-capstone/wing-drawing-package.pdf"
+      }
+    ],
+    "sidebarNote": "The December 2026 detailed design establishes the basis for manufacturing and testing in the next phase.",
+    "year": "2026–2027",
+    "homeCover": "in-progress"
+  },
+  {
+    "id": "club-aircraft",
+    "title": "AIAA club aircraft project",
+    "subtitle": "AIAA Student Chapter · University of Maine",
+    "categories": [
+      "Aerospace",
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "status": "In progress",
+    "imageLabel": "Club aircraft photograph / design render",
+    "summary": "Co-leading the wing subteam for a University of Maine AIAA student chapter aircraft designed using the 2026–2027 Design/Build/Fly rules.",
+    "objective": "Design, manufacture and test an electric radio-controlled aircraft based on the 2026–2027 AIAA Design/Build/Fly rules. The student chapter’s preliminary configuration is a high-wing, tapered pod-and-boom aircraft with twin-tractor propulsion, a conventional tail and taildragger landing gear. The rules specify three flight missions and a ground mission, covering flight demonstration, payload transport, sensor deployment and recovery, and protective shipping-container impact testing.",
+    "role": "As wing team co-leader, I assign tasks, coordinate the team and lead wing manufacturing. I work with the subteam on wing design and fabrication. The wing subteam is responsible for airfoil and planform selection, aerodynamic analysis, and manufacturing the wing and stabilizers.",
+    "approach": [
+      "Follow an iterative design and testing process involving three prototype stages.",
+      "P1 — Build a powered foam aircraft to test the selected configuration and assess its flight characteristics.",
+      "P2 — Manufacture a second prototype using the materials selected for the final aircraft, with potential integration and testing of the sensor system.",
+      "P3 — Develop the final aircraft using the experience and findings from the previous prototype stages."
+    ],
+    "metrics": [
+      [
+        "27",
+        "Student team members"
+      ],
+      [
+        "72 in",
+        "Preliminary wingspan"
+      ],
+      [
+        "4.25",
+        "Preliminary wing aspect ratio"
+      ],
+      [
+        "NACA 4412",
+        "Preliminary wing airfoil"
+      ],
+      [
+        "15.88 lb",
+        "Preliminary Mission 2 takeoff weight"
+      ],
+      [
+        "55 mph",
+        "Predicted cruise speed"
+      ]
+    ],
+    "outcome": "The team established a preliminary aircraft configuration and sizing baseline in its competition proposal. The project remains in progress, with detailed design, prototype manufacturing and testing as subsequent stages.",
+    "documents": [],
+    "year": "2026–2027",
+    "sidebarNote": "Aircraft specifications shown are preliminary estimates from the competition proposal, not measured flight performance."
+  },
+  {
+    "id": "oil-impingement",
+    "title": "Oil jet impingement cooling",
+    "subtitle": "Computational Flow Physics (CFP) Lab",
+    "categories": [
+      "Fluid & thermal systems",
+      "Instrumentation & controls",
+      "Manufacturing"
+    ],
+    "status": "In progress",
+    "featured": true,
+    "imageLabel": "Test rig CAD / experimental setup",
+    "summary": "CUGR research project investigating free-surface oil jet impingement heat transfer for electric vertical takeoff and landing (eVTOL) motor cooling.",
+    "objective": "Develop and calibrate an experimental apparatus to investigate the cooling characteristics of eVTOL gear and bearing lubricants under free-surface oil jet impingement.",
+    "role": "I am contributing to the design of the experimental apparatus, including the oil delivery system, heated test section, and selection of components and instrumentation.",
+    "approach": [
+      "Evaluate pumps, reservoirs, and interchangeable non-atomizing nozzles for controlled oil delivery over the intended operating range.",
+      "Design an electrically heated test section and plan temperature and heat-transfer measurements using thermocouples and infrared imaging.",
+      "Plan calibration against published automatic transmission fluid (ATF) impingement experiments before investigating the effects of jet velocity, oil and surface temperatures, impingement angle, and surface roughness on heat transfer."
+    ],
+    "metrics": [
+      [
+        "1–10 m/s",
+        "Target jet velocity"
+      ],
+      [
+        "25–90°C",
+        "Target oil temperature"
+      ],
+      [
+        "300–3000",
+        "Proposed Reynolds number"
+      ]
+    ],
+    "outcome": "The project is in the design phase, with the experimental apparatus and component selection currently being developed.",
+    "documents": [],
+    "year": "2026–2027"
+  },
+  {
+    "id": "l29-redesign",
+    "title": "L-29 Delfín redesign",
+    "subtitle": "MEE 449 · Aircraft Performance",
+    "categories": [
+      "Aerospace"
+    ],
+    "status": "Completed course project",
+    "featured": true,
+    "imageLabel": "Personal aircraft three-view drawing / CAD layout",
+    "summary": "Individual conceptual aircraft design project: H-Plane, a subsonic two-seat jet trainer based on the Aero L-29 Delfín mission.",
+    "objective": "Design a new aircraft for the same mission as the L-29 Delfín, using the reference aircraft’s published performance as design targets. The coursework required mission-based weight estimation, constraint sizing, configuration layout, aerodynamic modeling and a preliminary performance comparison. The final comparison uses the configuration without external fuel tanks.",
+    "role": "Completed the individual conceptual design, MATLAB sizing analysis, configuration layout and performance calculations for the MEE 449: Aircraft Performance course.",
+    "approach": [
+      "Compared the Anderson, Raymer and Sadraey weight-estimation methods; selected the Raymer estimate and calculated the fuel fraction with an allowance for reserve and trapped fuel.",
+      "Constructed a MATLAB thrust-to-weight versus wing-loading constraint diagram for stall, takeoff, landing, maximum speed, sustained turn, climb and ceiling; selected an initial design point and sized the wing and required thrust.",
+      "Retained the tandem cockpit, mid-wing, T-tail and tricycle landing gear layout. Developed a tapered wing (taper ratio 0.50, aspect ratio 5.36), sized the empennage and prepared the dimensioned three-view drawing.",
+      "Selected the Motorlet M-701 turbojet (8.73 kN rated thrust), the NACA 64₂-415 root and NACA 64₁-412 tip airfoils, and Fowler flaps; estimated the clean drag polar and lift coefficients for the clean, takeoff and landing configurations.",
+      "Compared preliminary estimates for speed, range, climb, service ceiling, stall and runway ground rolls against the L-29 reference values used in the course."
+    ],
+    "metrics": [
+      [
+        "3,074 kg",
+        "Estimated maximum takeoff mass"
+      ],
+      [
+        "18.56 m²",
+        "Wing area"
+      ],
+      [
+        "9.97 m",
+        "Wingspan"
+      ],
+      [
+        "8.96 m",
+        "Fuselage length"
+      ],
+      [
+        "8.73 kN",
+        "Selected engine rated thrust"
+      ]
+    ],
+    "outcome": "Completed the conceptual configuration, aircraft sizing and preliminary performance comparison. The analytical model predicted higher speed and climb performance, longer range and shorter runway rolls. The simplified aerodynamic model and the use of an Oswald efficiency correlation below its recommended aspect-ratio range may overestimate performance.",
+    "documents": [],
+    "image": "assets/l29/three-view-overview.jpeg",
+    "imageAlt": "H-Plane conceptual aircraft top, side and front views",
+    "imageCaption": "H-Plane configuration overview: top, side and front views from the original coursework.",
+    "thumbnailFit": "contain",
+    "documentLinks": [
+      {
+        "title": "Dimensioned three-view drawing (original A1 PDF)",
+        "path": "assets/l29/dimensioned-three-view.pdf"
+      }
+    ],
+    "fullGalleryTitle": "Design drawings and analysis",
+    "fullGalleryLayout": "paired",
+    "fullGallery": [
+      {
+        "image": "assets/l29/dimensioned-three-view.png",
+        "alt": "Original detailed aircraft drawing with dimensioned top, side and front views",
+        "caption": "Detailed three-view drawing, including geometry, landing gear and control surfaces. Open the original PDF for full dimensions."
+      },
+      {
+        "image": "assets/l29/constraint-diagram.png",
+        "alt": "MATLAB constraint diagram showing wing loading, thrust-to-weight ratio, feasible region and initial design point",
+        "caption": "Original MATLAB constraint diagram showing the reference aircraft and initial minimum-thrust design point, before final engine selection."
+      }
+    ],
+    "sidebarNote": "The drawing and original constraint plot are included. Performance values below are preliminary coursework predictions.",
+    "comparison": {
+      "title": "Preliminary performance comparison",
+      "headers": [
+        "Parameter",
+        "L-29 reference",
+        "H-Plane estimate"
+      ],
+      "rows": [
+        [
+          "Maximum takeoff mass (kg)",
+          "3,280",
+          "3,074"
+        ],
+        [
+          "Empty mass (kg)",
+          "2,364",
+          "2,023"
+        ],
+        [
+          "Wing area (m²)",
+          "19.8",
+          "18.56"
+        ],
+        [
+          "Maximum speed (km/h)",
+          "655",
+          "787"
+        ],
+        [
+          "Cruise speed (km/h)",
+          "545",
+          "600"
+        ],
+        [
+          "Range (km)",
+          "640",
+          "996"
+        ],
+        [
+          "Maximum climb rate (m/s)",
+          "14",
+          "23.44"
+        ],
+        [
+          "Service ceiling (m)",
+          "11,000",
+          "12,524"
+        ],
+        [
+          "Stall speed (km/h)",
+          "155",
+          "153"
+        ],
+        [
+          "Takeoff ground roll (m)",
+          "600",
+          "349"
+        ],
+        [
+          "Landing ground roll (m)",
+          "480",
+          "268"
+        ]
+      ],
+      "note": "Reference values and preliminary H-Plane predictions are from the final coursework comparison for the configuration without external fuel tanks. The calculations have not been independently validated; simplified aerodynamic assumptions may overestimate performance."
+    },
+    "year": "2026"
+  },
+  {
+    "id": "seds-rocketry",
+    "title": "SEDS rocketry",
+    "subtitle": "Students for the Exploration and Development of Space · University of Maine",
+    "categories": [
+      "Aerospace",
+      "Manufacturing"
+    ],
+    "status": "Completed club project",
+    "imageLabel": "Student rocket / team project photograph",
+    "summary": "Organized and helped construct the rocket for the first launch of the revived University of Maine SEDS chapter.",
+    "objective": "Conduct the first rocket launch of the revived SEDS chapter and establish a foundation for future student rocketry projects. A G-class model rocket motor was selected as the highest-power motor available to the team without certification.",
+    "role": "As vice president, I focused primarily on team organization and managing the design process. I also coordinated external outreach to arrange the launch in Cherryfield, Maine. During construction, I became one of the main hands-on contributors, working alongside the chapter president, other officers and several members.",
+    "approach": [
+      "Organized the team and coordinated progress during the design phase.",
+      "Communicated with external contacts and coordinated arrangements for the launch in Cherryfield, Maine.",
+      "Worked with the president, officers and members on rocket fabrication and assembly."
+    ],
+    "metrics": [],
+    "outcome": "The team constructed the rocket and conducted the first launch of the revived SEDS chapter in Cherryfield, Maine.",
+    "documents": [],
+    "image": "assets/seds-rocketry/launch.webp",
+    "imageAlt": "Student rocket lifting off from the launch rail.",
+    "imageCaption": "Launch captured by the GoPro near the launch rail.",
+    "thumbnailFit": "contain",
+    "sidebarNote": "Original photographs document the team’s fabrication work and first launch.",
+    "year": "2025",
+    "detailLead": {
+      "image": "assets/seds-rocketry/launch.webp",
+      "alt": "Student rocket lifting off from the launch rail.",
+      "caption": "Launch captured by the GoPro near the launch rail.",
+      "width": 2048,
+      "height": 1166
+    },
+    "gallery": [
+      {
+        "image": "assets/seds-rocketry/disassembled.webp",
+        "alt": "Rocket nose cone, body tube and fin assembly laid out on the workbench.",
+        "caption": "Rocket components before final assembly.",
+        "width": 2048,
+        "height": 1536
+      },
+      {
+        "image": "assets/seds-rocketry/assembled.webp",
+        "alt": "Assembled white student rocket standing on the lab workbench.",
+        "caption": "Assembled rocket in the lab.",
+        "width": 1536,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "adl-wind-tunnel",
+    "title": "Automated angle-of-attack adjustment mechanism",
+    "subtitle": "AeroSystems Dynamics Lab (ADL)",
+    "categories": [
+      "Mechanical design",
+      "Instrumentation & controls",
+      "Manufacturing"
+    ],
+    "status": "Completed research project",
+    "featured": true,
+    "imageLabel": "Angle-of-attack adjustment mechanism / load cell assembly",
+    "summary": "Stepper-motor-driven rotational mechanism for angle-of-attack adjustment during wind tunnel airfoil testing.",
+    "objective": "Develop an automated mechanism for adjusting the angle of attack of an airfoil during wind tunnel experiments, with a rotational range of ±90°.",
+    "role": "I designed and built the rotational mechanism.",
+    "approach": [
+      "Design and iterate a motorized angle-of-attack adjustment mechanism using a stepper motor and 3D-printed components.",
+      "Integrate the load cell assembly and incorporate a curved cable-routing slot to accommodate ±90° of rotation.",
+      "Work on control electronics and CAN bus communication for automated positioning."
+    ],
+    "metrics": [
+      [
+        "±90°",
+        "Angle-of-attack mechanism range (180° total)"
+      ],
+      [
+        "CAD",
+        "Mechanical development"
+      ],
+      [
+        "CAN",
+        "Control communication"
+      ]
+    ],
+    "outcome": "The rotational mechanism was designed and built with a ±90° adjustment range (180° total). Positioning accuracy and validation results have not yet been documented in this portfolio.",
+    "documents": [
+      "Complete mechanism CAD",
+      "Control architecture",
+      "Validation results"
+    ],
+    "image": "assets/adl-wind-tunnel/load-cell-isometric.webp",
+    "imageAlt": "Isometric CAD view of the load cell assembly within a circular mount.",
+    "imageCaption": "Load cell assembly — isometric CAD view.",
+    "thumbnailFit": "contain",
+    "fullGalleryTitle": "Load cell assembly — CAD views",
+    "fullGalleryLayout": "triplet",
+    "fullGallery": [
+      {
+        "image": "assets/adl-wind-tunnel/load-cell-top.webp",
+        "alt": "Top CAD view of the circular load cell assembly showing the central sensor and mounting holes.",
+        "caption": "Top view."
+      },
+      {
+        "image": "assets/adl-wind-tunnel/load-cell-bottom.webp",
+        "alt": "Underside CAD view of circular mount showing the curved cable routing slot and mounting holes.",
+        "caption": "Bottom view — curved cable-routing slot for ±90° rotation."
+      },
+      {
+        "image": "assets/adl-wind-tunnel/load-cell-side.webp",
+        "alt": "Side CAD view of the load cell assembly with the lower attachment visible.",
+        "caption": "Side view."
+      }
+    ],
+    "sidebarNote": "The CAD views and installation photographs document the load cell, cable-routing feature and motorized assembly. Additional control and validation documentation can be added later.",
+    "installedGallery": [
+      {
+        "image": "assets/adl-wind-tunnel/installed-mechanism-underside.webp",
+        "alt": "Underside of the installed rotational assembly showing the stepper motor, cable routing slot and wiring.",
+        "caption": "Underside of the installed mechanism, showing the motor and curved cable-routing slot."
+      },
+      {
+        "image": "assets/adl-wind-tunnel/installed-mechanism-top.webp",
+        "alt": "Top of the installed circular mechanism with the load cell visible inside the transparent wind tunnel test section.",
+        "caption": "Load cell assembly installed in the wind tunnel test section."
+      }
+    ],
+    "year": "2025"
+  },
+  {
+    "id": "adl-wind-tunnel-construction",
+    "title": "Wind tunnel design and construction",
+    "subtitle": "AeroSystems Dynamics Lab (ADL)",
+    "categories": [
+      "Fluid & thermal systems",
+      "Manufacturing"
+    ],
+    "status": "Completed research project",
+    "featured": false,
+    "imageLabel": "Wind tunnel construction photographs",
+    "summary": "Redesigned and manufactured a thicker-walled wind tunnel test section and contributed to rebuilding the ductwork, flow-conditioning hardware and fan assembly.",
+    "objective": "Modify the existing wind tunnel by increasing the test-section wall thickness, repairing the ductwork and constructing a fan duct with flow-conditioning hardware.",
+    "role": "I redesigned and manufactured the transparent test section, designed the wooden structure for the fan duct, and repaired the existing duct flanges. I also worked with a master’s student to install the honeycomb and flow-conditioning screens, assemble the fan duct and assist with the fan assembly. The master’s student was responsible for the fan and cone designs.",
+    "approach": [
+      "Redesigned the test section to increase its wall thickness and manufactured the replacement section.",
+      "Repaired existing ductwork by re-bonding or rebuilding flanges as needed.",
+      "Designed the wooden structure for the fan duct and collaborated on installation of the honeycomb and flow-conditioning screens.",
+      "Assisted the master’s student with assembling the fan duct, fans and associated cones."
+    ],
+    "metrics": [],
+    "outcome": "The modified test section, repaired ductwork, flow-conditioning section and four-fan assembly were integrated into the wind tunnel. Detailed dimensions, flow-conditioning configuration and test results can be added after the project records are reviewed.",
+    "documents": [
+      "Construction and design documentation"
+    ],
+    "image": "assets/adl-construction/assembled-tunnel.webp",
+    "imageAlt": "Assembled wind tunnel with four fan ducts, power electronics, and transparent test section",
+    "imageCaption": "Overall view of the assembled wind tunnel.",
+    "thumbnailFit": "contain",
+    "fullGalleryTitle": "Construction photographs",
+    "fullGalleryLayout": "paired",
+    "fullGallery": [
+      {
+        "image": "assets/adl-construction/test-section-fabrication.webp",
+        "alt": "Transparent test section panels held in position with blue tape",
+        "caption": "Fabrication of the transparent test section."
+      },
+      {
+        "image": "assets/adl-construction/partial-assembly.webp",
+        "alt": "Wind tunnel ductwork attached to the transparent test section and support frame",
+        "caption": "Test section, ductwork and support frame during assembly."
+      },
+      {
+        "image": "assets/adl-construction/duct-interior.webp",
+        "alt": "Interior of the large rectangular duct looking toward the test section",
+        "caption": "Interior view of the ductwork and test section."
+      },
+      {
+        "image": "assets/adl-construction/honeycomb-panel.webp",
+        "alt": "Four sections of honeycomb in a wooden support frame",
+        "caption": "Honeycomb flow-conditioning panel."
+      },
+      {
+        "image": "assets/adl-construction/fan-duct-assembly.webp",
+        "alt": "Four circular-to-square duct transitions mounted to a frame above the honeycomb",
+        "caption": "Fan duct assembly before fan installation."
+      },
+      {
+        "image": "assets/adl-construction/four-fan-bank.webp",
+        "alt": "Four installed fans viewed directly from the front",
+        "caption": "Four-fan bank following assembly."
+      }
+    ],
+    "sidebarNote": "The construction gallery uses original photographs. Further dimensional and experimental documentation will be added when available.",
+    "contributionFigure": {
+      "image": "assets/adl-construction/assembled-tunnel.webp",
+      "alt": "Assembled ADL wind tunnel with the fan bank on the left, the wooden fan duct structure at center, the black ductwork, and the transparent test section on the right.",
+      "caption": "Annotated overview of my contributions. The honeycomb and screens are inside the fan duct; the fans and cones were designed by the master’s student.",
+      "callouts": [
+        {
+          "title": "Wooden fan duct structure",
+          "detail": "Designed the structure; co-installed honeycomb and screens.",
+          "side": "left",
+          "y": 15,
+          "target": [
+            44,
+            11
+          ]
+        },
+        {
+          "title": "Fan assembly",
+          "detail": "Assisted with fan and cone assembly.",
+          "side": "left",
+          "y": 72,
+          "target": [
+            20,
+            68
+          ]
+        },
+        {
+          "title": "Duct flanges",
+          "detail": "Re-bonded or rebuilt the existing flanges.",
+          "side": "right",
+          "y": 20,
+          "target": [
+            66,
+            33
+          ]
+        },
+        {
+          "title": "Test section",
+          "detail": "Redesigned and manufactured thicker walls.",
+          "side": "right",
+          "y": 61,
+          "target": [
+            82,
+            45
+          ]
+        }
+      ]
+    },
+    "year": "2025"
+  },
+  {
+    "id": "ground-loop-piping",
+    "title": "Ground-source heat pump piping design",
+    "subtitle": "MEE 360 · Fluid Mechanics",
+    "categories": [
+      "Fluid & thermal systems"
+    ],
+    "status": "Completed course project",
+    "imageLabel": "Piping system layout / component photograph",
+    "summary": "Designed and sized a horizontal ground-loop circulation system for a 20 kW heat pump, including hydraulic analysis, pump selection, engineering drawings and cost estimation.",
+    "objective": "Design a piping and pump system to circulate water through a horizontal slinky-style ground heat exchanger. The assignment specified a 20 kW heat pump with a COP of 5, a maximum water temperature change of 5°C, a pipe-to-soil heat transfer rate of 60 W/m, HDPE piping with a minimum inner diameter of 12.5 mm, and a 15-year design life. The design had to balance installation and life-cycle costs.",
+    "role": "Completed the system design, spreadsheet analysis, pump and component selection, dimensioned engineering drawings, bill of materials and cost analysis as an individual Fluid Mechanics project.",
+    "approach": [
+      "Used a heat-pump energy balance to determine the ground heat transfer requirement, minimum water flow rate and minimum ground-loop pipe length.",
+      "Selected 1.5-inch PE4710 HDPE piping and evaluated friction losses, fitting losses and the heat pump’s water-side pressure drop to calculate the required pump head.",
+      "Selected a Grundfos ALPHA2 circulation pump, designed the piping layout and incorporated a combined 20-gallon vent and storage tank.",
+      "Prepared dimensioned system drawings, a bill of materials, an installed-cost estimate and a 15-year circulation-pump energy cost estimate based on the specified electricity price."
+    ],
+    "metrics": [
+      [
+        "20 kW",
+        "Specified heat pump output"
+      ],
+      [
+        "5",
+        "Specified heat pump COP"
+      ],
+      [
+        "5°C",
+        "Maximum water temperature change"
+      ],
+      [
+        "280 m",
+        "Selected total pipe length"
+      ],
+      [
+        "46 L/min",
+        "Calculated flow rate"
+      ],
+      [
+        "6.54 m",
+        "Calculated pump head"
+      ]
+    ],
+    "outcome": "The final design used a 278 m buried ground loop and approximately 2 m of indoor piping. The calculated pressure rise was 64.2 kPa, and the selected circulation pump had a reported electrical input of 120 W at the design point. Estimated installation cost was $5,920; the estimated 15-year pump energy cost was $864, assuming 2,000 operating hours per year and $0.24/kWh.",
+    "documents": [],
+    "image": "assets/ground-loop-piping/front-view.png",
+    "imageAlt": "Dimensioned front view of the circulation pump system, including the heat pump, tank, piping and pump.",
+    "imageCaption": "Dimensioned pump system — front view, from the original project report.",
+    "thumbnailFit": "contain",
+    "documentLinks": [],
+    "fullGalleryTitle": "System layout and engineering drawings",
+    "fullGallery": [
+      {
+        "image": "assets/ground-loop-piping/system-layout.png",
+        "alt": "Ground coil and basement pump system layout with red return and blue supply lines.",
+        "caption": "Overall ground-loop system layout and flow directions."
+      },
+      {
+        "image": "assets/ground-loop-piping/top-view.png",
+        "alt": "Dimensioned top view of the pump system and piping.",
+        "caption": "Dimensioned pump system — top view."
+      },
+      {
+        "image": "assets/ground-loop-piping/piping-analysis.png",
+        "alt": "Piping analysis worksheet with fluid properties, flow calculations, pressure losses and pump power estimates.",
+        "caption": "Original piping analysis worksheet."
+      }
+    ],
+    "sidebarNote": "Original engineering drawings, spreadsheet analysis and the final design report are included below.",
+    "year": "2025",
+    "fullGalleryLayout": "paired-plus-wide"
+  },
+  {
+    "id": "manufacturing-pressure-vessel",
+    "title": "PLA pressure vessel",
+    "subtitle": "MEE 330 · Manufacturing Engineering",
+    "year": "2025",
+    "categories": [
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "status": "Completed course project",
+    "imageLabel": "Assembled PLA pressure vessel",
+    "summary": "Designed and manufactured a small PLA pressure vessel as a three-person manufacturing course project.",
+    "objective": "Apply manufacturing and design principles to a small pressure vessel, combining additive manufacturing, machining and assembly within the course project constraints.",
+    "role": "Worked as part of a three-person team on the pressure vessel project.",
+    "approach": [
+      "Developed a two-part vessel design as a team.",
+      "Designed matching slots in the two vessel components to accommodate a flexible seal between the halves.",
+      "Combined additive manufacturing with machining and assembly.",
+      "Manufactured and assembled the vessel for the course’s hydrostatic testing exercise."
+    ],
+    "metrics": [
+      [
+        "PLA",
+        "Printed material"
+      ],
+      [
+        "2",
+        "Printed vessel components"
+      ],
+      [
+        "50 mL",
+        "Nominal design volume target"
+      ]
+    ],
+    "outcome": "The team successfully manufactured, assembled and tested the pressure vessel.",
+    "documents": [],
+    "image": "assets/manufacturing-pressure-vessel/assembled.png",
+    "imageAlt": "Assembled white PLA pressure vessel with bolted connection.",
+    "imageCaption": "Manufactured and assembled vessel.",
+    "thumbnailFit": "contain",
+    "gallery": [
+      {
+        "image": "assets/manufacturing-pressure-vessel/components.png",
+        "alt": "Two separately printed PLA pressure vessel halves.",
+        "caption": "Printed vessel components before assembly."
+      }
+    ],
+    "sidebarNote": "Photographs from the group project report."
+  },
+  {
+    "id": "manufacturing-hook",
+    "title": "3D-printed hook",
+    "subtitle": "MEE 330 · Manufacturing Engineering",
+    "year": "2025",
+    "categories": [
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "status": "Completed course project",
+    "imageLabel": "Final group hook submission",
+    "summary": "Designed and manufactured a lightweight 3D-printed hook as part of a team manufacturing course project.",
+    "objective": "Design and manufacture a lightweight, single-piece PLA hook that mounts to a plywood board and supports a 5 lb load for 10 seconds, with a maximum mass of 5 g.",
+    "role": "Contributed to the overall hook design process as part of the team.",
+    "approach": [
+      "Explore alternative hook geometries to balance structural strength, weight and manufacturability.",
+      "Consider material distribution, print orientation and infill for fused deposition modeling (FDM).",
+      "Evaluate the design against the assigned mass, load and deflection requirements."
+    ],
+    "metrics": [
+      [
+        "5 g",
+        "Maximum specified mass"
+      ],
+      [
+        "5 lb",
+        "Required qualification load"
+      ],
+      [
+        "10 s",
+        "Required load duration"
+      ],
+      [
+        "10 mm",
+        "Specified deflection limit"
+      ]
+    ],
+    "outcome": "The group successfully manufactured and tested the hook for the course project.",
+    "documents": [],
+    "image": "assets/manufacturing-hook/printed-hook.jpg",
+    "imageAlt": "Yellow PLA hook from the final group submission.",
+    "imageCaption": "Final hook manufactured for the group project.",
+    "thumbnailFit": "contain",
+    "sidebarNote": "The photograph is from the group project report."
+  },
+  {
+    "id": "flow-conditioning",
+    "title": "Wind tunnel flow conditioning",
+    "subtitle": "Wind Energy and Marine Operations (WEMO) Lab",
+    "categories": [
+      "Fluid & thermal systems",
+      "Manufacturing"
+    ],
+    "status": "Completed research project",
+    "featured": true,
+    "imageLabel": "Passive and spray grids / tunnel installation",
+    "summary": "Wind tunnel modifications for controlled turbulence and droplet-laden wind turbine wake experiments, including a honeycomb, passive grid and five-nozzle spray system.",
+    "objective": "Modify the WEMO Lab’s existing open-loop wind tunnel to enable two-phase (air–water droplet) wind turbine wake experiments. The goal was to establish a uniform background flow, generate controlled turbulence and introduce water droplets into the airflow to study particle–wake interactions and wake recovery under conditions relevant to offshore wind turbines.",
+    "role": "I contributed to the installation of the honeycomb, the design and fabrication of the passive and spray grids, their integration into the wind tunnel, and experimental setup and measurements. I presented the team’s work at the 2025 University of Maine Student Symposium.",
+    "approach": [
+      "Install a honeycomb with a cell length-to-diameter ratio of 8 downstream of the contraction cone to straighten the flow and improve freestream velocity uniformity.",
+      "Design a passive turbulence grid using empirical relationships for bar diameter, mesh size and downstream turbulence decay, targeting a turbulence intensity below 4%.",
+      "Integrate a five-nozzle water spray system with the passive grid. Select nozzle orifice diameter using an empirical droplet-size relationship to produce droplets intended to interact inertially with the wake turbulence.",
+      "Characterize the dry background flow using a calibrated Dantec MiniCTA constant-temperature anemometer with a hot-film probe. Record velocity fluctuations at 1 kHz and a freestream speed of 5 m/s.",
+      "Compare normalized velocity and turbulence-intensity profiles for the original tunnel, the honeycomb configuration and the passive-grid configuration."
+    ],
+    "metrics": [
+      [
+        "≈10%",
+        "Peak turbulence intensity before modifications"
+      ],
+      [
+        "<1%",
+        "Measured turbulence intensity in the central region after honeycomb"
+      ],
+      [
+        "≈3%",
+        "Typical measured turbulence intensity with passive grid"
+      ],
+      [
+        "8",
+        "Honeycomb cell aspect ratio"
+      ],
+      [
+        "5 m/s",
+        "Background-flow test speed"
+      ],
+      [
+        "1 kHz",
+        "Hot-film sampling frequency"
+      ],
+      [
+        "5",
+        "Water spray nozzles"
+      ]
+    ],
+    "outcome": "The dry-flow measurements showed that the honeycomb improved velocity uniformity and reduced turbulence intensity from local peaks of approximately 10% to below 1% in the central region. The passive grid generated a more uniform turbulence field of approximately 3% across much of the measured area, supporting droplet mixing in preparation for two-phase testing.",
+    "documents": [],
+    "image": "assets/flow-conditioning/spray-test.webp",
+    "imageAlt": "Water spray visible from nozzles mounted on the wind tunnel grid.",
+    "imageCaption": "Spray grid in operation during a water spray test.",
+    "thumbnailFit": "contain",
+    "sidebarNote": "Fabrication and spray-test photographs document the installed hardware; two workshop backgrounds were retouched to remove cleaning equipment. The 2025 symposium poster contains the original tunnel layout, design relationships, calibration curve and measured flow profiles.",
+    "documentLinks": [
+      {
+        "title": "2025 symposium research poster (includes measurement plots)",
+        "path": "assets/research/wemo-symposium-poster.pdf"
+      }
+    ],
+    "year": "2024",
+    "detailLead": {
+      "image": "assets/flow-conditioning/tunnel-modifications.png",
+      "alt": "Original poster figure showing the wind tunnel layout, honeycomb, passive grid and spray system photographs.",
+      "caption": "Wind tunnel modifications and installed components, from the team’s 2025 symposium poster.",
+      "width": 1154,
+      "height": 628
+    },
+    "photoSections": [
+      {
+        "title": "Passive grid and spray system fabrication",
+        "groups": [
+          {
+            "layout": "uniform",
+            "photos": [
+              {
+                "image": "assets/flow-conditioning/mounting-brackets-retouched.png",
+                "alt": "Wooden grid with black nozzle mounting brackets attached to the vertical supports.",
+                "caption": "Grid with nozzle mounting brackets (background retouched).",
+                "width": 1280,
+                "height": 960
+              },
+              {
+                "image": "assets/flow-conditioning/nozzle-installation-retouched.png",
+                "alt": "Brass spray nozzles mounted on brackets across the wooden grid.",
+                "caption": "Nozzle installation and fit-up (background retouched).",
+                "width": 1280,
+                "height": 960
+              },
+              {
+                "image": "assets/flow-conditioning/nozzle-manifold.webp",
+                "alt": "Close-up of brass spray nozzles connected to clear tubing.",
+                "caption": "Spray nozzle manifold.",
+                "width": 960,
+                "height": 1280
+              },
+              {
+                "image": "assets/flow-conditioning/installed-grid.webp",
+                "alt": "Spray nozzle manifold mounted across the wooden grid inside the wind tunnel.",
+                "caption": "Spray grid installed in the wind tunnel.",
+                "width": 960,
+                "height": 1280
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Spray test",
+        "groups": [
+          {
+            "layout": "wide",
+            "photos": [
+              {
+                "image": "assets/flow-conditioning/spray-test.webp",
+                "alt": "Water spray visible from nozzles mounted on the wind tunnel grid.",
+                "caption": "Spray grid in operation during a water spray test.",
+                "width": 1280,
+                "height": 591
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "droplet-detector",
+    "title": "Laser water droplet detector",
+    "subtitle": "Wind Energy and Marine Operations (WEMO) Lab",
+    "categories": [
+      "Instrumentation & controls",
+      "Manufacturing"
+    ],
+    "status": "Completed research project",
+    "featured": true,
+    "imageLabel": "Detector prototype / calibration setup",
+    "summary": "Iterative design and construction of an optical water droplet detector using a laser, phototransistor and Arduino.",
+    "objective": "Design and construct a water droplet detector for laboratory use. A laser-based optical sensing method was selected to detect individual water droplets passing through the beam.",
+    "role": "I designed and constructed the detector and its calibration setup, developed the detection code, and iteratively tested and improved the electronics and software.",
+    "approach": [
+      "Construct the initial prototype using a laser and a phototransistor to sense changes in light intensity as water droplets pass through the beam.",
+      "After the initial circuit proved insufficiently sensitive, add a comparator to distinguish droplet events from the sensor signal.",
+      "Add a potentiometer to adjust the comparator threshold and finalize the detection circuit.",
+      "Construct a calibration mechanism using a stepper motor modified to act as a pump, controlled by the Arduino interfaced with the detector circuit.",
+      "Pump water from a basin through tubing positioned above the apparatus to introduce droplets through the laser beam for testing and calibration.",
+      "Iterate the Arduino code multiple times to improve individual droplet detection and reduce missed events."
+    ],
+    "metrics": [],
+    "outcome": "A working detector prototype and calibration setup were developed through iterative circuit design, software refinement and benchtop testing. The system was not used in the wind tunnel experiments.",
+    "documents": [],
+    "image": "assets/droplet-detector/test-setup.webp",
+    "imageAlt": "Laboratory water droplet detector setup with laser, phototransistor, breadboard, Arduino, oscilloscope and laptop.",
+    "imageCaption": "Original laboratory test setup.",
+    "gallery": [
+      {
+        "image": "assets/droplet-detector/close-up.webp",
+        "alt": "Close-up of the laser, detector, test fixture and breadboard wiring.",
+        "caption": "Close-up of the optical sensing apparatus and electronics."
+      }
+    ],
+    "schematic": {
+      "image": "assets/droplet-detector/schematic.png",
+      "alt": "Wiring diagram showing the laser diode, phototransistor, Arduino, potentiometer and comparator.",
+      "caption": "Original circuit diagram, flattened and cleaned from a photograph."
+    },
+    "year": "2024",
+    "sidebarNote": "Original benchtop test photographs and the detector circuit schematic."
+  },
+  {
+    "id": "stirling-engine",
+    "title": "Coke-can Stirling engine",
+    "subtitle": "MEE 120 · Eng. Graphics & CAD",
+    "categories": [
+      "Fluid & thermal systems",
+      "Mechanical design",
+      "Manufacturing"
+    ],
+    "status": "Completed course project",
+    "imageLabel": "Stirling engine CAD assembly",
+    "summary": "Designed and constructed a coke-can Stirling engine as a course project for MEE 120: Eng. Graphics & CAD.",
+    "objective": "Apply the CAD skills developed in MEE 120 to design and construct a coke-can Stirling engine, including individual part models, a complete assembly and a technical drawing package.",
+    "role": "Modeled the engine components in SolidWorks, combined them into a complete assembly, prepared the technical drawings and worked on constructing the physical engine.",
+    "approach": [
+      "Designed and modeled the individual engine components.",
+      "Combined all components into a complete SolidWorks assembly.",
+      "Prepared dimensioned technical drawings, assembly drawings and a bill of materials as part of a 35-page drawing package.",
+      "Constructed the engine using the design and drawings."
+    ],
+    "metrics": [],
+    "outcome": "The project resulted in a complete CAD assembly, a technical drawing package and a physically constructed Stirling engine.",
+    "documents": [],
+    "image": "assets/stirling-engine/assembly.webp",
+    "imageAlt": "Isometric SolidWorks CAD view of assembled coke-can Stirling engine.",
+    "imageCaption": "Assembled engine — isometric CAD view.",
+    "thumbnailFit": "contain",
+    "gallery": [
+      {
+        "image": "assets/stirling-engine/section.webp",
+        "alt": "Section view of the Stirling engine revealing the internal mechanism, crankshaft and displacer.",
+        "caption": "Section view showing the internal mechanism."
+      }
+    ],
+    "fullGallery": [
+      {
+        "image": "assets/stirling-engine/exploded.webp",
+        "alt": "Exploded CAD assembly showing cans, flywheel, crankshaft, displacer and elbow subassembly.",
+        "caption": "Exploded assembly with component relationships."
+      }
+    ],
+    "drawings": [
+      {
+        "image": "assets/stirling-engine/drawing-01.png",
+        "alt": "Dimensioned assembly drawing with three orthographic views and isometric view.",
+        "caption": "Dimensioned assembly drawing."
+      },
+      {
+        "image": "assets/stirling-engine/drawing-02.png",
+        "alt": "Exploded assembly drawing with part callouts and assembly notes.",
+        "caption": "Exploded assembly drawing."
+      },
+      {
+        "image": "assets/stirling-engine/drawing-03.png",
+        "alt": "Bill of materials including component descriptions and vendor information.",
+        "caption": "Bill of materials."
+      }
+    ],
+    "documentLinks": [
+      {
+        "title": "Complete drawing package (35 pages)",
+        "path": "assets/stirling-engine/drawing-package.pdf"
+      }
+    ],
+    "sidebarNote": "The CAD views and technical drawings document the engine design.",
+    "year": "2023"
+  }
+]

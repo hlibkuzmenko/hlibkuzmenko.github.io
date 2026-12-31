@@ -1,0 +1,218 @@
+{
+  "assets/stirling-engine/drawing-03.png": [
+    2200,
+    1424
+  ],
+  "assets/stirling-engine/drawing-01.png": [
+    2200,
+    1424
+  ],
+  "assets/stirling-engine/exploded.webp": [
+    1908,
+    1176
+  ],
+  "assets/stirling-engine/drawing-02.png": [
+    2200,
+    1424
+  ],
+  "assets/stirling-engine/assembly.webp": [
+    1308,
+    919
+  ],
+  "assets/stirling-engine/section.webp": [
+    1185,
+    1029
+  ],
+  "assets/research/wemo-symposium-poster.png": [
+    1800,
+    1350
+  ],
+  "assets/droplet-detector/test-setup.webp": [
+    1280,
+    960
+  ],
+  "assets/droplet-detector/schematic.png": [
+    1848,
+    851
+  ],
+  "assets/droplet-detector/close-up.webp": [
+    960,
+    1280
+  ],
+  "assets/ground-loop-piping/system-layout.png": [
+    1894,
+    1066
+  ],
+  "assets/ground-loop-piping/top-view.png": [
+    1187,
+    492
+  ],
+  "assets/ground-loop-piping/front-view.png": [
+    1228,
+    751
+  ],
+  "assets/ground-loop-piping/piping-analysis.png": [
+    1649,
+    784
+  ],
+  "assets/manufacturing-hook/printed-hook.jpg": [
+    1150,
+    433
+  ],
+  "assets/flow-conditioning/mounting-brackets.webp": [
+    1280,
+    960
+  ],
+  "assets/flow-conditioning/spray-test.webp": [
+    1280,
+    591
+  ],
+  "assets/flow-conditioning/tunnel-modifications.png": [
+    1154,
+    628
+  ],
+  "assets/flow-conditioning/nozzle-manifold.webp": [
+    960,
+    1280
+  ],
+  "assets/flow-conditioning/installed-grid.webp": [
+    960,
+    1280
+  ],
+  "assets/flow-conditioning/mounting-brackets-retouched.png": [
+    1280,
+    960
+  ],
+  "assets/flow-conditioning/nozzle-installation.webp": [
+    1280,
+    960
+  ],
+  "assets/flow-conditioning/nozzle-installation-retouched.png": [
+    1280,
+    960
+  ],
+  "assets/adl-construction/honeycomb-panel.webp": [
+    1536,
+    2048
+  ],
+  "assets/adl-construction/duct-interior.webp": [
+    2048,
+    1536
+  ],
+  "assets/adl-construction/four-fan-bank.webp": [
+    2048,
+    1536
+  ],
+  "assets/adl-construction/test-section-fabrication.webp": [
+    1536,
+    2048
+  ],
+  "assets/adl-construction/assembled-tunnel.webp": [
+    2048,
+    1536
+  ],
+  "assets/adl-construction/partial-assembly.webp": [
+    2048,
+    1536
+  ],
+  "assets/adl-construction/fan-duct-assembly.webp": [
+    1536,
+    2048
+  ],
+  "assets/manufacturing-pressure-vessel/port.png": [
+    960,
+    1280
+  ],
+  "assets/manufacturing-pressure-vessel/assembled.png": [
+    1280,
+    1145
+  ],
+  "assets/manufacturing-pressure-vessel/components.png": [
+    1280,
+    890
+  ],
+  "assets/adl-wind-tunnel/load-cell-side.webp": [
+    1216,
+    609
+  ],
+  "assets/adl-wind-tunnel/load-cell-bottom.webp": [
+    1579,
+    969
+  ],
+  "assets/adl-wind-tunnel/load-cell-isometric.webp": [
+    1699,
+    1018
+  ],
+  "assets/adl-wind-tunnel/installed-mechanism-underside.webp": [
+    1536,
+    2048
+  ],
+  "assets/adl-wind-tunnel/installed-mechanism-top.webp": [
+    1536,
+    2048
+  ],
+  "assets/adl-wind-tunnel/load-cell-top.webp": [
+    1560,
+    1131
+  ],
+  "assets/dbf-capstone/wing-front.webp": [
+    1636,
+    649
+  ],
+  "assets/dbf-capstone/wing-top.webp": [
+    1554,
+    766
+  ],
+  "assets/dbf-capstone/wing-isometric.webp": [
+    1561,
+    1015
+  ],
+  "assets/dbf-capstone/wing-side.webp": [
+    1348,
+    600
+  ],
+  "assets/dbf-capstone/aircraft-assembly.png": [
+    1870,
+    1445
+  ],
+  "assets/dbf-capstone/wing-assembly.png": [
+    1430,
+    1105
+  ],
+  "assets/dbf-capstone/wing-flaperons.png": [
+    1430,
+    1105
+  ],
+  "assets/dbf-capstone/wing-exploded.png": [
+    1430,
+    1105
+  ],
+  "assets/seds-rocketry/launch.webp": [
+    2048,
+    1166
+  ],
+  "assets/seds-rocketry/disassembled.webp": [
+    2048,
+    1536
+  ],
+  "assets/seds-rocketry/fin-assembly.webp": [
+    1536,
+    2048
+  ],
+  "assets/seds-rocketry/assembled.webp": [
+    1536,
+    2048
+  ],
+  "assets/l29/dimensioned-three-view.png": [
+    2600,
+    1837
+  ],
+  "assets/l29/constraint-diagram.png": [
+    1380,
+    904
+  ],
+  "assets/l29/three-view-overview.jpeg": [
+    1225,
+    679
+  ]
+}
