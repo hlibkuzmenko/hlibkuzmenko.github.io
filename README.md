@@ -12,5 +12,5 @@ Open `docs/index.html` in your browser, or run `python3 -m http.server 8000 --di
 - Edit `docs/assets/site.css` for styling and `docs/assets/filter.js` for filter interactions.
 - Confirm permission for unpublished research, team photos, CAD, and reports. Verify all claims and dates before public sharing.
 
-## GitHub Pages (when ready)
-Copy the contents of `docs/` (including `.nojekyll`) into a GitHub Pages publishing directory or use your preferred GitHub Actions workflow. Alternatively place the contents in a `docs/` folder and configure Pages to deploy from that branch and folder. Remove the prototype's noindex meta tag in the generator when you intentionally want indexing and regenerate. Do not make the repository or site public until reviewed.
+## GitHub Pages
+The portfolio is hosted from the `docs/` folder of the `main` branch at https://hlibkuzmenko.com. Keep `docs/CNAME` and `docs/.nojekyll` intact. Regenerate the HTML and commit the updated source and generated pages when making changes.

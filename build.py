@@ -13,7 +13,7 @@ image_dimensions=json.loads((root/'image-dimensions.json').read_text())
 def render_page(title, body, prefix='', description='Mechanical and aerospace engineering portfolio of Hlib Kuzmenko.'):
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{e(description)}"><meta name="robots" content="noindex,nofollow"><title>{e(title)}</title><link rel="stylesheet" href="{prefix}assets/site.css"></head>
+<meta name="description" content="{e(description)}"><title>{e(title)}</title><link rel="stylesheet" href="{prefix}assets/site.css"></head>
 <body><a href="#main" class="skip">Skip to content</a>
 <header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="mark" href="{prefix}index.html"><span class="monogram" aria-hidden="true">HK</span>Hlib Kuzmenko</a><div class="links"><a href="{prefix}index.html#projects">Projects</a><a href="{prefix}index.html#research">Research</a><a href="{prefix}index.html#about">About</a><a class="nav-resume" href="{prefix}index.html#resume">Résumé &amp; CV</a></div></nav></header>
 <main id="main">{body}</main>
@@ -108,7 +108,7 @@ home=f'''
 '''
 (dist/'index.html').write_text(render_page('Hlib Kuzmenko | Engineering Portfolio',home),encoding='utf-8')
 for i,p in enumerate(projects):
-    approach='<ul>'+''.join(f'<li>{e(a)}</li>' for a in p['approach'])+'</ul>' if p['approach'] else '<p>Engineering approach and design decisions to be documented.</p>'
+    approach='<ul>'+''.join(f'<li>{e(a)}</li>' for a in p['approach'])+'</ul>' if p['approach'] else ''
     metrics='<h2>Project parameters</h2><div class="metrics">'+''.join(f'<div class="metric"><strong>{e(v)}</strong><span>{e(l)}</span></div>' for v,l in p['metrics'])+'</div>' if p['metrics'] else ''
     docs = "".join(f'<a class="document document-link" href="../{e(d["path"])}" target="_blank" rel="noopener"><strong>{e(d["title"])}</strong><small>Open PDF</small></a>' for d in p.get("documentLinks",[]) if (dist/d["path"]).is_file())
     supporting = '<h2>Supporting materials</h2>'+docs if docs else ''

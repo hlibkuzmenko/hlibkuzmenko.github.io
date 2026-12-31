@@ -419,7 +419,7 @@
         "Control communication"
       ]
     ],
-    "outcome": "The rotational mechanism was designed and built with a ±90° adjustment range (180° total). Positioning accuracy and validation results have not yet been documented in this portfolio.",
+    "outcome": "The rotational mechanism was designed and built with a ±90° adjustment range (180° total).",
     "documents": [
       "Complete mechanism CAD",
       "Control architecture",
@@ -448,7 +448,7 @@
         "caption": "Side view."
       }
     ],
-    "sidebarNote": "The CAD views and installation photographs document the load cell, cable-routing feature and motorized assembly. Additional control and validation documentation can be added later.",
+    "sidebarNote": "The CAD views and installation photographs document the load cell, cable-routing feature and motorized assembly.",
     "installedGallery": [
       {
         "image": "assets/adl-wind-tunnel/installed-mechanism-underside.webp",
@@ -478,13 +478,13 @@
     "objective": "Modify the existing wind tunnel by increasing the test-section wall thickness, repairing the ductwork and constructing a fan duct with flow-conditioning hardware.",
     "role": "I redesigned and manufactured the transparent test section, designed the wooden structure for the fan duct, and repaired the existing duct flanges. I also worked with a master’s student to install the honeycomb and flow-conditioning screens, assemble the fan duct and assist with the fan assembly. The master’s student was responsible for the fan and cone designs.",
     "approach": [
-      "Redesigned the test section to increase its wall thickness and manufactured the replacement section.",
-      "Repaired existing ductwork by re-bonding or rebuilding flanges as needed.",
-      "Designed the wooden structure for the fan duct and collaborated on installation of the honeycomb and flow-conditioning screens.",
-      "Assisted the master’s student with assembling the fan duct, fans and associated cones."
+      "Increased the test-section wall thickness to improve panel stiffness while retaining transparent walls for visual access, then manufactured and assembled the replacement section.",
+      "Repaired the existing ductwork by re-bonding or rebuilding flanges rather than replacing the entire duct.",
+      "Designed a wooden fan-duct structure to support the flow-conditioning hardware, then collaborated on installing the honeycomb and flow-conditioning screens.",
+      "Assisted the master’s student in integrating the four-fan array and fan cones with the fan duct."
     ],
     "metrics": [],
-    "outcome": "The modified test section, repaired ductwork, flow-conditioning section and four-fan assembly were integrated into the wind tunnel. Detailed dimensions, flow-conditioning configuration and test results can be added after the project records are reviewed.",
+    "outcome": "The modified test section, repaired ductwork, flow-conditioning section and four-fan assembly were integrated into the wind tunnel.",
     "documents": [
       "Construction and design documentation"
     ],
@@ -526,7 +526,7 @@
         "caption": "Four-fan bank following assembly."
       }
     ],
-    "sidebarNote": "The construction gallery uses original photographs. Further dimensional and experimental documentation will be added when available.",
+    "sidebarNote": "The construction gallery uses original photographs.",
     "contributionFigure": {
       "image": "assets/adl-construction/assembled-tunnel.webp",
       "alt": "Assembled ADL wind tunnel with the fan bank on the left, the wooden fan duct structure at center, the black ductwork, and the transparent test section on the right.",
